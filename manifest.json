@@ -1,0 +1,18 @@
+{
+  "id": "catch_em_all_gen3",
+  "name": "Catch 'em All Gen 3",
+  "version": "1.0.0",
+  "api": 3,
+  "games": ["gen3"],
+  "entry": "main.lua",
+  "profile": "content",
+  "category": "GAMEPLAY",
+  "game_version": ">=0.0.0-0 <2.0.0",
+  "priority": 100,
+  "permissions": ["engine_internals"],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "description": "All 386 Pokémon in one playthrough of Ruby, Sapphire or Emerald: every starter, gifts, fossils, new wild Pokémon and the legends of every region, with clues in the game.",
+  "github": "zingamau-dev/catch_em_all_gen3"
+}

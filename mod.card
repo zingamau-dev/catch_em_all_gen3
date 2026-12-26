@@ -1,0 +1,29 @@
+-- Sharing metadata: read by tooling and the manager detail pane.
+return {
+  summary = "All 386 Pokémon in one playthrough of Ruby, Sapphire or Emerald: starters, gifts, new wild Pokémon and legends, each with a story and a clue.",
+  author = "zingamau-dev",
+  support = "https://github.com/zingamau-dev/catch_em_all_gen3",
+  tags = { "gameplay", "encounters", "legendaries", "catch-em-all" },
+  compat = { modApi = 3, games = { "gen3" } },
+  differences = {
+    added = {
+      "The starters of Kanto, Johto and Hoenn, given by people as you win badges",
+      "Gifts, an Egg, fossils and the items that the games never give",
+      "Legends of every region after the League, one battle each",
+      "A scholar in Prof. Birch's lab with a clue for everything",
+      "Ruby and Sapphire: the National Dex from Prof. Birch after the League",
+      "Option FOREIGN POKéMON: Kanto and Johto species after the League or from the start",
+    },
+    changed = {
+      "Wild tables hold new species; no original species disappears, some are less common in a few areas",
+    },
+    known = {
+      "Trade evolutions still need a trade: use Self Trade",
+      "A legend that is knocked out does not come back",
+      "FireRed and LeafGreen are not supported yet",
+    },
+  },
+  credits = {
+    { who = "pret/pokeruby and pret/pokeemerald", for_ = "the maps, scripts and encounter tables this mod is checked against" },
+  },
+}
